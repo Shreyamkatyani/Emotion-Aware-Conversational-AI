@@ -1,0 +1,10 @@
+{
+    "Base Model": "NousResearch/Meta-Llama-3-8B-Instruct",
+    "GPU Type": "NVIDIA GeForce RTX 3090 (Spot Instance)",
+    "Total Training Samples": 12611,
+    "Runtime (Hours)": 1.4502,
+    "Spot Hourly Rate (USD)": 0.25,
+    "Estimated Total Cost (USD)": 0.3626,
+    "Cost per 1,000 Samples (USD)": 0.0287,
+    "Final Training Loss": 1.2843
+}

@@ -1,0 +1,44 @@
+--- empathetic_dialogues ---
+facebook/empathetic_dialogues
+pixelsandpointers/empathetic_dialogues_for_lm
+ia-bentebib/empathetic_dialogues_fr
+Adapting/empathetic_dialogues_v2
+Adapting/empathetic_dialogues_with_special_tokens
+bdotloh/empathetic-dialogues-contexts
+bdotloh/empathetic-dialogues-labelled-with-empathy-and-emotion-scores
+aegrif/CIS6930_DAAGR_Empathetic_Dialogues
+lighteval/empathetic_dialogues
+ashiyakatuka11/empathetic_dialogues_context
+--- counsel_chat ---
+nbertagnolli/counsel-chat
+loaiabdalslam/counselchat
+Intuit-GenSRF/es_counsel_chat
+steve-cse/counsel_chat
+sujayC66/157_mental_health_Counsel_Chat
+dbruner23/davids-counsel-chat
+Rahulrayudu/counsel_chat
+Vedant64/counsel_chat
+Jingy2000/multi-turn-counsel-chat
+Remex23/counselchat-llama2
+--- ESConv ---
+thu-coai/esconv
+heegyu/esconv-KEMI
+Ashokajou51/ESConv_Sorted
+Ashokajou51/ESConv_Original
+Estwld/esconv_llm
+LUOHANYU/Esconv_roles
+giliit/split_esconv
+arg0x/esconv-extract
+LUOHANYU/EsconvdatasetPre1
+LUOHANYU/Esconvdataset2
+--- MentalChat ---
+ShenLab/MentalChat16K
+sojhung/mental_chat
+Leehowhenry/Emotional-Answer-MentalChat16K
+kamruzzaman-asif/MentalChat16K
+TVRRaviteja/MentalChat16K-split
+EddySL/MentalChat16K-Gemma3n
+Devique/mentalchat16k_sharegpt
+Devique/mentalchat24k_merged
+Devique/mentalchat24k_clean
+drd01/MentalChat-Bias-Subset-200
